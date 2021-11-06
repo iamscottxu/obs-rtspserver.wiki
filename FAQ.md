@@ -5,9 +5,9 @@ See also https://github.com/iamscottxu/obs-rtspserver/issues/1.
 Please download and install the VC++ runtime. https://www.microsoft.com/en-US/download/details.aspx?id=48145# 
 
 ## Ubuntu
-插件需要Qt 5.12版本才能正常加载。
+This plugin depends on Qt 5.12 version.
 
-如果你使用的是Ubuntu 18.04或更低版本，你无法通过默认软件包源安装Qt 5.12版本，但是可以使用PPA源安装：
+If the operating system is Ubuntu 18.04 or lower, you cannot install Qt 5.12 from the default source. Install Qt using the PPA source:
 ```Bash
 sudo add-apt-repository ppa:beineri/opt-qt-5.12.0-bionic
 sudo apt-get update
