@@ -15,3 +15,4 @@ sudo apt-get install qt514-meta-minimal -y
 echo "export LD_LIBRARY_PATH=/opt/qt512/lib/" | sudo tee -a /etc/profile
 source profile
 ```
+However, we recommend to upgrade the operating system to the latest version.
